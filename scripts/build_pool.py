@@ -26,7 +26,7 @@ from collections import defaultdict
 from datetime import datetime, timezone
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-ACCOUNT = os.path.join(HERE, "account.json")
+ACCOUNT = os.environ.get("ACCOUNT_FILE", os.path.join(HERE, "account.json"))
 POOL = os.path.join(HERE, "pool.json")
 WS_DIR = os.environ.get("WS_DIR", "/tmp/warpscout")
 WS = os.path.join(WS_DIR, "warpscout")

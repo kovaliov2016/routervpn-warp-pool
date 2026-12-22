@@ -38,13 +38,14 @@ jobs:
           SAMPLE: ${{ github.event.inputs.sample || '2' }}
           TIMEOUT: ${{ github.event.inputs.timeout || '2' }}
           COUNTRIES: ${{ github.event.inputs.countries }}
+          ACCOUNT_FILE: account-us.json
         run: python3 scripts/build_pool.py
 
       - name: Commit pool
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add pool.json account.json
+          git add pool.json account.json account-us.json pool-ru.json
           if git diff --cached --quiet; then echo 'no changes'; exit 0; fi
           git commit -m "chore: update WARP pool $(date -u +%Y-%m-%dT%H:%MZ)"
           git push
