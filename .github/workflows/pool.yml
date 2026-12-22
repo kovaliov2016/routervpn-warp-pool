@@ -1,0 +1,46 @@
+name: WARP pool
+
+on:
+  schedule:
+    - cron: '23 */2 * * *'
+  workflow_dispatch:
+    inputs:
+      sample:
+        description: 'warpscout -n: addresses sampled per subnet'
+        default: '2'
+      timeout:
+        description: 'warpscout -t: per-request timeout, seconds'
+        default: '2'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: warp-pool
+  cancel-in-progress: false
+
+jobs:
+  pool:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Build WARP pool
+        env:
+          SAMPLE: ${{ github.event.inputs.sample || '2' }}
+          TIMEOUT: ${{ github.event.inputs.timeout || '2' }}
+        run: python3 scripts/build_pool.py
+
+      - name: Commit pool
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add pool.json account.json
+          if git diff --cached --quiet; then echo 'no changes'; exit 0; fi
+          git commit -m "chore: update WARP pool $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
