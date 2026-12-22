@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-22T14:57:35Z",
+ "updated": "2026-12-22T21:37:31Z",
  "protocol": "awg",
  "countries": {
   "US": {
    "name": "US",
-   "best": "8.47.69.192:2408",
-   "top_speed_mbps": 978,
-   "top_ping_ms": 6,
-   "count": 14
+   "best": "8.39.125.132:2408",
+   "top_speed_mbps": 882,
+   "top_ping_ms": 2,
+   "count": 28
   }
  },
  "entries": [
   {
-   "endpoint": "8.47.69.192:2408",
-   "node": "SEA",
+   "endpoint": "8.39.125.132:2408",
+   "node": "IAD",
    "seen_as": "US",
    "endpoint_ping_ms": null,
-   "tunnel_ping_ms": 6,
+   "tunnel_ping_ms": 2,
    "loss_pct": 0,
-   "speed_mbps": 978,
-   "city": "Seattle",
+   "speed_mbps": 882,
+   "city": "Dulles",
    "country": "US",
    "country_name": "US",
-   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = aAAIssb0AfjMuFAiRDLTcf+KPrTqDd+2a8iwi0/N6lU=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 8.47.69.192:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
+   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = mOf+/OR4AUE1/QfCKQ//UqWp7/P816iAwrIgJ2k9uXI=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 8.39.125.132:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
   },
   {
-   "endpoint": "188.114.98.19:2408",
-   "node": "SEA",
+   "endpoint": "188.114.98.126:2408",
+   "node": "IAD",
    "seen_as": "US",
    "endpoint_ping_ms": null,
-   "tunnel_ping_ms": 6,
+   "tunnel_ping_ms": 2,
    "loss_pct": 0,
-   "speed_mbps": 942,
-   "city": "Seattle",
+   "speed_mbps": 551,
+   "city": "Dulles",
    "country": "US",
    "country_name": "US",
-   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = aAAIssb0AfjMuFAiRDLTcf+KPrTqDd+2a8iwi0/N6lU=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 188.114.98.19:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
+   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = mOf+/OR4AUE1/QfCKQ//UqWp7/P816iAwrIgJ2k9uXI=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 188.114.98.126:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
   },
   {
-   "endpoint": "188.114.97.38:2408",
-   "node": "SEA",
+   "endpoint": "8.34.146.199:2408",
+   "node": "IAD",
    "seen_as": "US",
    "endpoint_ping_ms": null,
-   "tunnel_ping_ms": 5,
+   "tunnel_ping_ms": 1,
    "loss_pct": 0,
-   "speed_mbps": 825,
-   "city": "Seattle",
+   "speed_mbps": 516,
+   "city": "Dulles",
    "country": "US",
    "country_name": "US",
-   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = aAAIssb0AfjMuFAiRDLTcf+KPrTqDd+2a8iwi0/N6lU=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 188.114.97.38:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
+   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = mOf+/OR4AUE1/QfCKQ//UqWp7/P816iAwrIgJ2k9uXI=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 8.34.146.199:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
   }
  ]
 }
