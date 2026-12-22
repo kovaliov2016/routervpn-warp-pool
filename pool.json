@@ -1,100 +1,54 @@
 {
- "updated": "2026-12-22T14:52:20Z",
+ "updated": "2026-12-22T14:57:35Z",
  "protocol": "awg",
  "countries": {
-  "SE": {
-   "name": "Швеция",
-   "best": "8.39.214.79:2408",
-   "top_speed_mbps": 42,
-   "top_ping_ms": 31,
-   "count": 10
-  },
-  "NL": {
-   "name": "Нидерланды",
-   "best": "162.159.195.133:2408",
-   "top_speed_mbps": 28,
-   "top_ping_ms": 57,
-   "count": 4
+  "US": {
+   "name": "US",
+   "best": "8.47.69.192:2408",
+   "top_speed_mbps": 978,
+   "top_ping_ms": 6,
+   "count": 14
   }
  },
  "entries": [
   {
-   "endpoint": "162.159.195.133:2408",
-   "node": "AMS",
-   "seen_as": "RU",
-   "endpoint_ping_ms": 25,
-   "tunnel_ping_ms": 57,
+   "endpoint": "8.47.69.192:2408",
+   "node": "SEA",
+   "seen_as": "US",
+   "endpoint_ping_ms": null,
+   "tunnel_ping_ms": 6,
    "loss_pct": 0,
-   "speed_mbps": 28,
-   "city": "Amsterdam",
-   "country": "NL",
-   "country_name": "Нидерланды",
-   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = 4A8Q0wMXojgA1qD6pFhBYnpBzL4bILOoQyi+QdmlJlI=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 162.159.195.133:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
+   "speed_mbps": 978,
+   "city": "Seattle",
+   "country": "US",
+   "country_name": "US",
+   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = aAAIssb0AfjMuFAiRDLTcf+KPrTqDd+2a8iwi0/N6lU=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 8.47.69.192:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
   },
   {
-   "endpoint": "188.114.99.6:2408",
-   "node": "AMS",
-   "seen_as": "RU",
-   "endpoint_ping_ms": 48,
-   "tunnel_ping_ms": 55,
+   "endpoint": "188.114.98.19:2408",
+   "node": "SEA",
+   "seen_as": "US",
+   "endpoint_ping_ms": null,
+   "tunnel_ping_ms": 6,
    "loss_pct": 0,
-   "speed_mbps": 24,
-   "city": "Amsterdam",
-   "country": "NL",
-   "country_name": "Нидерланды",
-   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = 4A8Q0wMXojgA1qD6pFhBYnpBzL4bILOoQyi+QdmlJlI=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 188.114.99.6:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
+   "speed_mbps": 942,
+   "city": "Seattle",
+   "country": "US",
+   "country_name": "US",
+   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = aAAIssb0AfjMuFAiRDLTcf+KPrTqDd+2a8iwi0/N6lU=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 188.114.98.19:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
   },
   {
-   "endpoint": "188.114.96.112:2408",
-   "node": "AMS",
-   "seen_as": "RU",
-   "endpoint_ping_ms": 26,
-   "tunnel_ping_ms": 62,
+   "endpoint": "188.114.97.38:2408",
+   "node": "SEA",
+   "seen_as": "US",
+   "endpoint_ping_ms": null,
+   "tunnel_ping_ms": 5,
    "loss_pct": 0,
-   "speed_mbps": 12,
-   "city": "Amsterdam",
-   "country": "NL",
-   "country_name": "Нидерланды",
-   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = 4A8Q0wMXojgA1qD6pFhBYnpBzL4bILOoQyi+QdmlJlI=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 188.114.96.112:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
-  },
-  {
-   "endpoint": "8.39.214.79:2408",
-   "node": "ARN",
-   "seen_as": "RU",
-   "endpoint_ping_ms": 48,
-   "tunnel_ping_ms": 31,
-   "loss_pct": 0,
-   "speed_mbps": 42,
-   "city": "Stockholm",
-   "country": "SE",
-   "country_name": "Швеция",
-   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = 4A8Q0wMXojgA1qD6pFhBYnpBzL4bILOoQyi+QdmlJlI=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 8.39.214.79:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
-  },
-  {
-   "endpoint": "8.39.204.38:2408",
-   "node": "ARN",
-   "seen_as": "RU",
-   "endpoint_ping_ms": 23,
-   "tunnel_ping_ms": 30,
-   "loss_pct": 0,
-   "speed_mbps": 38,
-   "city": "Stockholm",
-   "country": "SE",
-   "country_name": "Швеция",
-   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = 4A8Q0wMXojgA1qD6pFhBYnpBzL4bILOoQyi+QdmlJlI=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 8.39.204.38:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
-  },
-  {
-   "endpoint": "8.35.211.105:2408",
-   "node": "ARN",
-   "seen_as": "RU",
-   "endpoint_ping_ms": 24,
-   "tunnel_ping_ms": 31,
-   "loss_pct": 0,
-   "speed_mbps": 35,
-   "city": "Stockholm",
-   "country": "SE",
-   "country_name": "Швеция",
-   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = 4A8Q0wMXojgA1qD6pFhBYnpBzL4bILOoQyi+QdmlJlI=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 8.35.211.105:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
+   "speed_mbps": 825,
+   "city": "Seattle",
+   "country": "US",
+   "country_name": "US",
+   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = aAAIssb0AfjMuFAiRDLTcf+KPrTqDd+2a8iwi0/N6lU=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 188.114.97.38:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
   }
  ]
 }
