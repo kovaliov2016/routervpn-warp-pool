@@ -11,6 +11,9 @@ on:
       timeout:
         description: 'warpscout -t: per-request timeout, seconds'
         default: '2'
+      countries:
+        description: 'ISO2 countries filter (comma separated; empty = all)'
+        default: ''
 
 permissions:
   contents: write
@@ -34,6 +37,7 @@ jobs:
         env:
           SAMPLE: ${{ github.event.inputs.sample || '2' }}
           TIMEOUT: ${{ github.event.inputs.timeout || '2' }}
+          COUNTRIES: ${{ github.event.inputs.countries }}
         run: python3 scripts/build_pool.py
 
       - name: Commit pool

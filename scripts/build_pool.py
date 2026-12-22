@@ -34,10 +34,7 @@ REPORT = os.path.join(WS_DIR, "report.txt")
 CONF = os.path.join(WS_DIR, "best.conf")
 
 # ISO2 countries: RU + Europe + Latin America.
-COUNTRIES = (
-    "RU,DE,NL,FR,GB,PL,SE,FI,EE,LV,LT,ES,IT,RO,CZ,AT,CH,BE,DK,NO,IE,PT,"
-    "HU,BG,GR,SK,SI,HR,RS,UA,MD,BR,MX,AR,CL,CO,PE,UY,EC,PA,CR"
-)
+COUNTRIES = os.environ.get("COUNTRIES", "RU,DE,NL,FR,GB,PL,SE,FI,EE,LV,LT,ES,IT,RO,CZ,AT,CH,BE,DK,NO,IE,PT,HU,BG,GR,SK,SI,HR,RS,UA,MD,BR,MX,AR,CL,CO,PE,UY,EC,PA,CR")
 SAMPLE = os.environ.get("SAMPLE", "2")
 TIMEOUT = os.environ.get("TIMEOUT", "2")
 TOP_N = int(os.environ.get("TOP_N", "3"))
@@ -191,8 +188,10 @@ def main():
         os.remove(CONF)
 
     args = [WS, "scan", "-a", ACCOUNT, "-p", "awg", "-P", "-speed",
-            "-country", COUNTRIES, "-n", SAMPLE, "-t", TIMEOUT,
-            "-o", REPORT, "-conf", CONF]
+            "-n", SAMPLE, "-t", TIMEOUT]
+    if COUNTRIES.strip():
+        args += ["-country", COUNTRIES]
+    args += ["-o", REPORT, "-conf", CONF]
     rc = run(args, timeout=3000)
     if not os.path.exists(REPORT):
         sys.exit("no warpscout report produced (rc=%s)" % rc)
