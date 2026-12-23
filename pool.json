@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-22T21:37:31Z",
+ "updated": "2026-12-23T02:41:23Z",
  "protocol": "awg",
  "countries": {
   "US": {
    "name": "US",
-   "best": "8.39.125.132:2408",
-   "top_speed_mbps": 882,
-   "top_ping_ms": 2,
+   "best": "188.114.96.234:2408",
+   "top_speed_mbps": 890,
+   "top_ping_ms": 6,
    "count": 28
   }
  },
  "entries": [
   {
-   "endpoint": "8.39.125.132:2408",
-   "node": "IAD",
+   "endpoint": "188.114.96.234:2408",
+   "node": "MSP",
    "seen_as": "US",
    "endpoint_ping_ms": null,
-   "tunnel_ping_ms": 2,
+   "tunnel_ping_ms": 6,
    "loss_pct": 0,
-   "speed_mbps": 882,
-   "city": "Dulles",
+   "speed_mbps": 890,
+   "city": "Minneapolis",
    "country": "US",
    "country_name": "US",
-   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = mOf+/OR4AUE1/QfCKQ//UqWp7/P816iAwrIgJ2k9uXI=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 8.39.125.132:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
+   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = KB/tlKg55PxlHSN7ibi2U+j7o8jttNXN6byPqh7u2nA=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 188.114.96.234:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
   },
   {
-   "endpoint": "188.114.98.126:2408",
-   "node": "IAD",
+   "endpoint": "188.114.98.132:2408",
+   "node": "MSP",
    "seen_as": "US",
    "endpoint_ping_ms": null,
-   "tunnel_ping_ms": 2,
+   "tunnel_ping_ms": 6,
    "loss_pct": 0,
-   "speed_mbps": 551,
-   "city": "Dulles",
+   "speed_mbps": 492,
+   "city": "Minneapolis",
    "country": "US",
    "country_name": "US",
-   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = mOf+/OR4AUE1/QfCKQ//UqWp7/P816iAwrIgJ2k9uXI=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 188.114.98.126:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
+   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = KB/tlKg55PxlHSN7ibi2U+j7o8jttNXN6byPqh7u2nA=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 188.114.98.132:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
   },
   {
-   "endpoint": "8.34.146.199:2408",
-   "node": "IAD",
+   "endpoint": "8.39.214.208:2408",
+   "node": "MSP",
    "seen_as": "US",
    "endpoint_ping_ms": null,
-   "tunnel_ping_ms": 1,
+   "tunnel_ping_ms": 6,
    "loss_pct": 0,
-   "speed_mbps": 516,
-   "city": "Dulles",
+   "speed_mbps": 475,
+   "city": "Minneapolis",
    "country": "US",
    "country_name": "US",
-   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = mOf+/OR4AUE1/QfCKQ//UqWp7/P816iAwrIgJ2k9uXI=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 8.34.146.199:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
+   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = KB/tlKg55PxlHSN7ibi2U+j7o8jttNXN6byPqh7u2nA=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 8.39.214.208:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
   }
  ]
 }
