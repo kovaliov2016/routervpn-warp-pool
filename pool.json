@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-23T02:41:23Z",
+ "updated": "2026-12-23T11:42:46Z",
  "protocol": "awg",
  "countries": {
   "US": {
    "name": "US",
-   "best": "188.114.96.234:2408",
-   "top_speed_mbps": 890,
-   "top_ping_ms": 6,
+   "best": "8.39.204.133:2408",
+   "top_speed_mbps": 874,
+   "top_ping_ms": 2,
    "count": 28
   }
  },
  "entries": [
   {
-   "endpoint": "188.114.96.234:2408",
-   "node": "MSP",
+   "endpoint": "8.39.204.133:2408",
+   "node": "IAD",
    "seen_as": "US",
    "endpoint_ping_ms": null,
-   "tunnel_ping_ms": 6,
+   "tunnel_ping_ms": 2,
    "loss_pct": 0,
-   "speed_mbps": 890,
-   "city": "Minneapolis",
+   "speed_mbps": 874,
+   "city": "Dulles",
    "country": "US",
    "country_name": "US",
-   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = KB/tlKg55PxlHSN7ibi2U+j7o8jttNXN6byPqh7u2nA=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 188.114.96.234:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
+   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = AKydFRIBGcT/0o7uzWAtyK7igyPfuzVVSI+sKc/OvW4=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 8.39.204.133:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
   },
   {
-   "endpoint": "188.114.98.132:2408",
-   "node": "MSP",
+   "endpoint": "8.39.214.57:2408",
+   "node": "IAD",
    "seen_as": "US",
    "endpoint_ping_ms": null,
-   "tunnel_ping_ms": 6,
+   "tunnel_ping_ms": 2,
    "loss_pct": 0,
-   "speed_mbps": 492,
-   "city": "Minneapolis",
+   "speed_mbps": 674,
+   "city": "Dulles",
    "country": "US",
    "country_name": "US",
-   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = KB/tlKg55PxlHSN7ibi2U+j7o8jttNXN6byPqh7u2nA=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 188.114.98.132:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
+   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = AKydFRIBGcT/0o7uzWAtyK7igyPfuzVVSI+sKc/OvW4=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 8.39.214.57:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
   },
   {
-   "endpoint": "8.39.214.208:2408",
-   "node": "MSP",
+   "endpoint": "8.34.70.191:2408",
+   "node": "IAD",
    "seen_as": "US",
    "endpoint_ping_ms": null,
-   "tunnel_ping_ms": 6,
+   "tunnel_ping_ms": 2,
    "loss_pct": 0,
-   "speed_mbps": 475,
-   "city": "Minneapolis",
+   "speed_mbps": 667,
+   "city": "Dulles",
    "country": "US",
    "country_name": "US",
-   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = KB/tlKg55PxlHSN7ibi2U+j7o8jttNXN6byPqh7u2nA=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 8.39.214.208:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
+   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = AKydFRIBGcT/0o7uzWAtyK7igyPfuzVVSI+sKc/OvW4=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 8.34.70.191:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
   }
  ]
 }
