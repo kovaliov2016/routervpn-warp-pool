@@ -1,24 +1,24 @@
 {
   "id": "3f04618e-bb08-46dd-907b-e77aaddc66c1",
   "token": "6d5ff546-1023-4d8d-b0e5-f1b42df2334b",
-  "private_key": "aC7/AplN8vzW4qPk82iZDCDQ2I+eI4zBHiujQNUHglQ=",
+  "private_key": "SCROWGvg0u32SLHc7EpABqxsZxwUfS4qfUxPOsMmLkw=",
   "peer_public_key": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=",
   "ipv4": "172.16.0.2",
-  "ipv6": "2606:4700:110:886b:5101:a435:fcb5:ae66",
+  "ipv6": "2606:4700:110:8dc4:1af3:7f12:174c:438a",
   "masque": {
-    "id": "ffec8b59-0c45-4b61-9d4e-661fc8d54b35",
-    "token": "ba5a3b1e-3099-4254-a55c-586833500652",
-    "private_key": "MHcCAQEEIMfKz+GhReGyS6p41gtUT6XXugLeHHUvBSp10IWtxcQFoAoGCCqGSM49AwEHoUQDQgAEczGehdCl8B04qZ8cVZA1n5rXRHiQ/MPIzFNDoDHJPcyk2x3lvecmJ6+kQ7EIwpJbWRPj09JnZHv+P4pvSfHZoA==",
+    "id": "d5d5a4bc-7123-4461-b30f-90fdd326ad9d",
+    "token": "d73c4678-7733-4ce1-96cc-1dc07394edd0",
+    "private_key": "MHcCAQEEIAGPZNAyt0/Z7dp1nQCM6glUtODLxEae1CECrAmMQnEvoAoGCCqGSM49AwEHoUQDQgAETaWlmlyYy9GaYko3PF+DkB/N59sN7TDnk5pQdmctyRjZAF4tCQgK+fTdgUuHOxS8wxT3rMQblLg3dDSIBmuGRA==",
     "peer_public_key": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG\n7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==\n-----END PUBLIC KEY-----\n",
     "ipv4": "172.16.0.2",
-    "ipv6": "2606:4700:110:8481:7a54:d590:6dfa:c415"
+    "ipv6": "2606:4700:110:8b6d:fcb4:700:66fb:2667"
   },
   "outer": {
     "id": "3927bedf-94f2-441d-9369-9aa6ce2913c9",
     "token": "94091b0d-5cc8-4f82-8f63-f2b2a6adec59",
-    "private_key": "kNpfoLxGbj8h6Vpz23FDcp97pKZL1ZfQ5r54uD+/2Wk=",
+    "private_key": "2IFZk0gtqNw4H9UbTlDPpHh3Z/DxY1RZYgCHrnH6i2Q=",
     "peer_public_key": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=",
     "ipv4": "172.16.0.2",
-    "ipv6": "2606:4700:110:8da9:6aa9:7f83:65b0:3e"
+    "ipv6": "2606:4700:110:8670:fc6:18ec:750c:bde5"
   }
 }

@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-24T17:23:51Z",
+ "updated": "2026-12-24T23:08:55Z",
  "protocol": "awg",
  "countries": {
   "US": {
    "name": "US",
-   "best": "162.159.192.7:1701",
-   "top_speed_mbps": 743,
-   "top_ping_ms": 10,
+   "best": "8.35.211.144:2408",
+   "top_speed_mbps": 686,
+   "top_ping_ms": 11,
    "count": 28
   }
  },
  "entries": [
   {
-   "endpoint": "162.159.192.7:1701",
-   "node": "LAX",
+   "endpoint": "8.35.211.144:2408",
+   "node": "DFW",
    "seen_as": "US",
    "endpoint_ping_ms": null,
-   "tunnel_ping_ms": 10,
+   "tunnel_ping_ms": 11,
    "loss_pct": 0,
-   "speed_mbps": 743,
-   "city": "Los Angeles",
+   "speed_mbps": 686,
+   "city": "Dallas-Fort Worth",
    "country": "US",
    "country_name": "US",
-   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = aC7/AplN8vzW4qPk82iZDCDQ2I+eI4zBHiujQNUHglQ=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 162.159.192.7:1701\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
+   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = SCROWGvg0u32SLHc7EpABqxsZxwUfS4qfUxPOsMmLkw=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 8.35.211.144:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
   },
   {
-   "endpoint": "8.39.204.48:2408",
-   "node": "LAX",
+   "endpoint": "8.39.204.126:500",
+   "node": "DFW",
    "seen_as": "US",
    "endpoint_ping_ms": null,
-   "tunnel_ping_ms": 8,
+   "tunnel_ping_ms": 11,
    "loss_pct": 0,
-   "speed_mbps": 699,
-   "city": "Los Angeles",
+   "speed_mbps": 659,
+   "city": "Dallas-Fort Worth",
    "country": "US",
    "country_name": "US",
-   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = aC7/AplN8vzW4qPk82iZDCDQ2I+eI4zBHiujQNUHglQ=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 8.39.204.48:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
+   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = SCROWGvg0u32SLHc7EpABqxsZxwUfS4qfUxPOsMmLkw=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 8.39.204.126:500\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
   },
   {
-   "endpoint": "8.6.112.118:500",
-   "node": "LAX",
+   "endpoint": "8.39.214.253:2408",
+   "node": "DFW",
    "seen_as": "US",
    "endpoint_ping_ms": null,
-   "tunnel_ping_ms": 10,
+   "tunnel_ping_ms": 11,
    "loss_pct": 0,
-   "speed_mbps": 697,
-   "city": "Los Angeles",
+   "speed_mbps": 630,
+   "city": "Dallas-Fort Worth",
    "country": "US",
    "country_name": "US",
-   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = aC7/AplN8vzW4qPk82iZDCDQ2I+eI4zBHiujQNUHglQ=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 8.6.112.118:500\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
+   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = SCROWGvg0u32SLHc7EpABqxsZxwUfS4qfUxPOsMmLkw=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 8.39.214.253:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
   }
  ]
 }
