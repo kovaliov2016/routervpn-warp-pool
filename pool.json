@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-29T21:25:24Z",
+ "updated": "2026-12-30T02:52:06Z",
  "protocol": "awg",
  "countries": {
   "US": {
    "name": "US",
-   "best": "8.35.211.118:2408",
-   "top_speed_mbps": 626,
-   "top_ping_ms": 2,
+   "best": "8.39.204.21:2408",
+   "top_speed_mbps": 846,
+   "top_ping_ms": 5,
    "count": 28
   }
  },
  "entries": [
   {
-   "endpoint": "8.35.211.118:2408",
+   "endpoint": "8.39.204.21:2408",
    "node": "IAD",
    "seen_as": "US",
    "endpoint_ping_ms": null,
-   "tunnel_ping_ms": 2,
+   "tunnel_ping_ms": 5,
    "loss_pct": 0,
-   "speed_mbps": 626,
+   "speed_mbps": 846,
    "city": "Dulles",
    "country": "US",
    "country_name": "US",
-   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = mEXqvYPxgDNmL8N9KpctdTtLzDOSENh8yV6DxUtPz0U=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 8.35.211.118:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
+   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = YHiyoAsrECQz8Q6tZHJOvNDEuAJsNjn4DHh09e2dtnY=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 8.39.204.21:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
   },
   {
-   "endpoint": "188.114.97.235:2408",
+   "endpoint": "8.34.70.225:2408",
    "node": "IAD",
    "seen_as": "US",
    "endpoint_ping_ms": null,
-   "tunnel_ping_ms": 2,
+   "tunnel_ping_ms": 6,
    "loss_pct": 0,
-   "speed_mbps": 603,
+   "speed_mbps": 816,
    "city": "Dulles",
    "country": "US",
    "country_name": "US",
-   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = mEXqvYPxgDNmL8N9KpctdTtLzDOSENh8yV6DxUtPz0U=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 188.114.97.235:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
+   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = YHiyoAsrECQz8Q6tZHJOvNDEuAJsNjn4DHh09e2dtnY=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 8.34.70.225:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
   },
   {
-   "endpoint": "8.39.204.217:2408",
+   "endpoint": "8.35.211.143:2408",
    "node": "IAD",
    "seen_as": "US",
    "endpoint_ping_ms": null,
-   "tunnel_ping_ms": 1,
+   "tunnel_ping_ms": 6,
    "loss_pct": 0,
-   "speed_mbps": 587,
+   "speed_mbps": 798,
    "city": "Dulles",
    "country": "US",
    "country_name": "US",
-   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = mEXqvYPxgDNmL8N9KpctdTtLzDOSENh8yV6DxUtPz0U=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 8.39.204.217:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
+   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = YHiyoAsrECQz8Q6tZHJOvNDEuAJsNjn4DHh09e2dtnY=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 8.35.211.143:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
   }
  ]
 }
