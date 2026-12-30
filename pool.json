@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-30T12:04:30Z",
+ "updated": "2026-12-30T19:47:55Z",
  "protocol": "awg",
  "countries": {
   "US": {
    "name": "US",
-   "best": "188.114.99.116:2408",
-   "top_speed_mbps": 764,
-   "top_ping_ms": 8,
+   "best": "8.34.70.218:2408",
+   "top_speed_mbps": 618,
+   "top_ping_ms": 6,
    "count": 28
   }
  },
  "entries": [
   {
-   "endpoint": "188.114.99.116:2408",
-   "node": "LAX",
+   "endpoint": "8.34.70.218:2408",
+   "node": "MSP",
    "seen_as": "US",
    "endpoint_ping_ms": null,
-   "tunnel_ping_ms": 8,
+   "tunnel_ping_ms": 6,
    "loss_pct": 0,
-   "speed_mbps": 764,
-   "city": "Los Angeles",
+   "speed_mbps": 618,
+   "city": "Minneapolis",
    "country": "US",
    "country_name": "US",
-   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = CH9tV4oeYUvDAsDn22glvXobfaJGVcUSUt/Vxj1KP30=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 188.114.99.116:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
+   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = oErRBhwKwpKmrvuqj1Wbu28H7FmfMiao+VJDTmu1qXc=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 8.34.70.218:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
   },
   {
-   "endpoint": "8.34.146.113:2408",
-   "node": "LAX",
+   "endpoint": "8.47.69.107:2408",
+   "node": "MSP",
    "seen_as": "US",
    "endpoint_ping_ms": null,
-   "tunnel_ping_ms": 8,
+   "tunnel_ping_ms": 6,
    "loss_pct": 0,
-   "speed_mbps": 711,
-   "city": "Los Angeles",
+   "speed_mbps": 609,
+   "city": "Minneapolis",
    "country": "US",
    "country_name": "US",
-   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = CH9tV4oeYUvDAsDn22glvXobfaJGVcUSUt/Vxj1KP30=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 8.34.146.113:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
+   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = oErRBhwKwpKmrvuqj1Wbu28H7FmfMiao+VJDTmu1qXc=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 8.47.69.107:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
   },
   {
-   "endpoint": "8.39.204.113:2408",
-   "node": "LAX",
+   "endpoint": "162.159.195.216:2408",
+   "node": "MSP",
    "seen_as": "US",
    "endpoint_ping_ms": null,
-   "tunnel_ping_ms": 8,
+   "tunnel_ping_ms": 6,
    "loss_pct": 0,
-   "speed_mbps": 637,
-   "city": "Los Angeles",
+   "speed_mbps": 575,
+   "city": "Minneapolis",
    "country": "US",
    "country_name": "US",
-   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = CH9tV4oeYUvDAsDn22glvXobfaJGVcUSUt/Vxj1KP30=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 8.39.204.113:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
+   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = oErRBhwKwpKmrvuqj1Wbu28H7FmfMiao+VJDTmu1qXc=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 162.159.195.216:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
   }
  ]
 }
