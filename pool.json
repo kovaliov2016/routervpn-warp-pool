@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-31T23:47:29Z",
+ "updated": "2027-01-01T07:23:39Z",
  "protocol": "awg",
  "countries": {
   "US": {
    "name": "US",
-   "best": "8.39.125.119:2408",
-   "top_speed_mbps": 762,
-   "top_ping_ms": 2,
+   "best": "188.114.97.116:2408",
+   "top_speed_mbps": 826,
+   "top_ping_ms": 6,
    "count": 28
   }
  },
  "entries": [
   {
-   "endpoint": "8.39.125.119:2408",
-   "node": "IAD",
+   "endpoint": "188.114.97.116:2408",
+   "node": "PDX",
    "seen_as": "US",
    "endpoint_ping_ms": null,
-   "tunnel_ping_ms": 2,
+   "tunnel_ping_ms": 6,
    "loss_pct": 0,
-   "speed_mbps": 762,
-   "city": "Dulles",
+   "speed_mbps": 826,
+   "city": "Portland",
    "country": "US",
    "country_name": "US",
-   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = 2HfEhWKJuMvqO9ixaGR4FPhjipXtDj6HpdmdiqGTVmc=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 8.39.125.119:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
+   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = GHnNKfLMKg5/m52XHusfyiuX42vzjMNZ2P0SejZpdmE=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 188.114.97.116:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
   },
   {
-   "endpoint": "8.39.204.31:2408",
-   "node": "IAD",
+   "endpoint": "8.35.211.124:2408",
+   "node": "PDX",
    "seen_as": "US",
    "endpoint_ping_ms": null,
-   "tunnel_ping_ms": 2,
+   "tunnel_ping_ms": 6,
    "loss_pct": 0,
-   "speed_mbps": 632,
-   "city": "Dulles",
+   "speed_mbps": 826,
+   "city": "Portland",
    "country": "US",
    "country_name": "US",
-   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = 2HfEhWKJuMvqO9ixaGR4FPhjipXtDj6HpdmdiqGTVmc=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 8.39.204.31:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
+   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = GHnNKfLMKg5/m52XHusfyiuX42vzjMNZ2P0SejZpdmE=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 8.35.211.124:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
   },
   {
-   "endpoint": "8.6.112.179:2408",
-   "node": "IAD",
+   "endpoint": "188.114.96.119:2408",
+   "node": "PDX",
    "seen_as": "US",
    "endpoint_ping_ms": null,
-   "tunnel_ping_ms": 1,
+   "tunnel_ping_ms": 6,
    "loss_pct": 0,
-   "speed_mbps": 607,
-   "city": "Dulles",
+   "speed_mbps": 807,
+   "city": "Portland",
    "country": "US",
    "country_name": "US",
-   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = 2HfEhWKJuMvqO9ixaGR4FPhjipXtDj6HpdmdiqGTVmc=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 8.6.112.179:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
+   "config": "[Interface]\nAddress = 172.16.0.2/32\nPrivateKey = GHnNKfLMKg5/m52XHusfyiuX42vzjMNZ2P0SejZpdmE=\nMTU = 1280\nDNS = 1.1.1.1, 1.0.0.1\nJc = 6\nJmin = 10\nJmax = 50\nI1 = <r 2><b 0x858000010001000000000669636c6f756403636f6d0000010001c00c000100010000105a00044d583737>\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nEndpoint = 188.114.96.119:2408\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n"
   }
  ]
 }
